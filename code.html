@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Início: Dashboard do Aluno</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "secondary": "#34d399", // Soft green for Amazonian hint
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen flex flex-col antialiased">
+<!-- Main Content Area -->
+<div class="flex-1 overflow-y-auto pb-24">
+<!-- Header Section -->
+<header class="flex items-center justify-between px-6 pt-12 pb-6 bg-white dark:bg-slate-800 sticky top-0 z-10 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Smiling nurse portrait" class="w-12 h-12 rounded-full object-cover border-2 border-primary" data-alt="Portrait of a nursing student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQkzI4Rq-szYsE9f0w2iDxs1ftXCyJtRQ-ABHgPlpa8JWqJV3kXSCXGIoWsK-laVUJaX4_eJDeh3LufGSoZjfjHEA-nc55IAneRYtHAO-7nc4KmhsWT-LQpCXyMcPYo1N8lJUbL8jlqVA8aqUi6G3o5A1o0hREidltEdnzQustSZjRzxmYaD6uTjDtYT8_fuCx03O9Gz3HI4ozY1L9h9hDOSuzredMWUAXAmumYcAp6e6vjgXg6myLgIs8nzOEkGtui6ZoBBH8lGv2"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-secondary rounded-full border-2 border-white dark:border-slate-800"></div>
+</div>
+<div>
+<p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Bom dia,</p>
+<h1 class="text-xl font-bold text-slate-900 dark:text-white leading-tight">Enf. Ana Silva</h1>
+</div>
+</div>
+<button class="relative p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full transition-colors">
+<span class="material-symbols-outlined text-[28px]">notifications</span>
+<span class="absolute top-2 right-2.5 w-2 h-2 bg-red-500 rounded-full"></span>
+</button>
+</header>
+<!-- Progress Section -->
+<section class="px-6 py-6">
+<div class="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold text-slate-800 dark:text-white">Progresso Geral</h2>
+<span class="text-primary bg-primary/10 px-3 py-1 rounded-full text-xs font-bold">Módulo 3</span>
+</div>
+<div class="flex items-center gap-6">
+<!-- Circular Progress -->
+<div class="relative w-24 h-24 flex-shrink-0">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<path class="text-slate-100 dark:text-slate-700" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3"></path>
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="75, 100" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center flex-col">
+<span class="text-xl font-bold text-primary">75%</span>
+</div>
+</div>
+<div class="flex flex-col gap-2 flex-1">
+<p class="text-sm text-slate-500 dark:text-slate-400">Você completou 12 de 16 módulos de Geriatria Cardiovascular.</p>
+<button class="text-sm font-semibold text-primary hover:text-blue-700 text-left flex items-center gap-1 group">
+                            Ver detalhes 
+                            <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Continue Learning Section -->
+<section class="px-6 mb-8">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Continuar de onde parou</h3>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700 transition-all hover:shadow-md">
+<div class="absolute top-3 left-3 z-10">
+<span class="bg-white/90 dark:bg-slate-900/90 backdrop-blur text-primary text-xs font-bold px-2 py-1 rounded shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">play_circle</span>
+                        Em andamento
+                    </span>
+</div>
+<div class="h-32 w-full bg-slate-200 relative">
+<!-- Abstract Amazonian context image -->
+<div class="absolute inset-0 bg-gradient-to-r from-teal-800/80 to-blue-900/60 mix-blend-multiply z-10"></div>
+<img alt="Medical simulation setup" class="w-full h-full object-cover" data-alt="Elderly patient care simulation scene" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6o6uP8ftvl58Glysd02KbILSMx0WlbnRWDUBuueogzLQF15hkXFQlrhLvUAc6ZoWWOxOnhBdd5XV6PLg29fHIETu96RbqINiZaJiojkcsHy5yFGhYNO29t7cIO7b2fpoHZ7mNdnv_QUUsYLtZ-F-hdLTDBZsptcL4KLDlBcre494mzIbH9Z1OtvavdSeuKKUMlL2V-xBiEEY4mdO2EyBuTzcLsejKoQkMjHI-veOY7AgwiKLPg0txlMXnl2Y_U3LM0b5q3DPlT-Ep"/>
+</div>
+<div class="p-4 flex items-center justify-between">
+<div>
+<h4 class="text-base font-bold text-slate-900 dark:text-white mb-1">Simulação: Hipertensão em Idosos</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                            15 min restantes • Módulo 3
+                        </p>
+</div>
+<button class="bg-primary hover:bg-blue-600 text-white p-3 rounded-full shadow-lg shadow-blue-500/30 flex items-center justify-center transition-transform hover:scale-105">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+<!-- Progress bar at bottom of card -->
+<div class="h-1 w-full bg-slate-100 dark:bg-slate-700">
+<div class="h-full bg-secondary w-2/3"></div>
+</div>
+</div>
+</section>
+<!-- Quick Shortcuts Grid -->
+<section class="px-6 pb-6">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Acesso Rápido</h3>
+<div class="grid grid-cols-2 gap-4">
+<!-- Card 1 -->
+<a class="flex flex-col gap-3 p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 hover:border-primary/30 transition-colors shadow-sm group" href="#">
+<div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">cardiology</span>
+</div>
+<div>
+<h5 class="font-bold text-slate-800 dark:text-slate-100 text-sm">Anatomia</h5>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Cardíaca</p>
+</div>
+</a>
+<!-- Card 2 -->
+<a class="flex flex-col gap-3 p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 hover:border-primary/30 transition-colors shadow-sm group" href="#">
+<div class="w-10 h-10 rounded-lg bg-teal-50 dark:bg-teal-900/20 flex items-center justify-center text-teal-600 group-hover:bg-teal-600 group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">medication</span>
+</div>
+<div>
+<h5 class="font-bold text-slate-800 dark:text-slate-100 text-sm">Farmacologia</h5>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Medicamentos</p>
+</div>
+</a>
+<!-- Card 3 -->
+<a class="flex flex-col gap-3 p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 hover:border-primary/30 transition-colors shadow-sm group" href="#">
+<div class="w-10 h-10 rounded-lg bg-orange-50 dark:bg-orange-900/20 flex items-center justify-center text-orange-600 group-hover:bg-orange-600 group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">local_hospital</span>
+</div>
+<div>
+<h5 class="font-bold text-slate-800 dark:text-slate-100 text-sm">Emergência</h5>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Protocolos</p>
+</div>
+</a>
+<!-- Card 4 -->
+<a class="flex flex-col gap-3 p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 hover:border-primary/30 transition-colors shadow-sm group" href="#">
+<div class="w-10 h-10 rounded-lg bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center text-purple-600 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div>
+<h5 class="font-bold text-slate-800 dark:text-slate-100 text-sm">Glossário</h5>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Termos Técnicos</p>
+</div>
+</a>
+</div>
+</section>
+<!-- Daily Tip Section (Amazon Context) -->
+<section class="px-6 pb-6">
+<div class="bg-gradient-to-br from-green-50 to-emerald-50 dark:from-slate-800 dark:to-slate-800 border border-green-100 dark:border-slate-700 rounded-xl p-4 flex gap-4 items-start">
+<div class="bg-white dark:bg-slate-700 p-2 rounded-lg shadow-sm text-secondary shrink-0">
+<span class="material-symbols-outlined">forest</span>
+</div>
+<div>
+<h6 class="text-sm font-bold text-slate-900 dark:text-white mb-1">Dica Regional</h6>
+<p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Lembre-se de considerar os fatores ambientais amazônicos na hipertensão de idosos ribeirinhos.
+                    </p>
+</div>
+</div>
+</section>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 pb-safe pt-2 px-6 z-50">
+<div class="flex justify-between items-center pb-4"> <!-- Added pb-4 for safe area on newer phones if needed -->
+<!-- Active Item -->
+<a class="flex flex-col items-center gap-1 min-w-[64px] group" href="#">
+<div class="p-1.5 rounded-full bg-primary/10 text-primary transition-colors">
+<span class="material-symbols-outlined filled text-[24px]" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<span class="text-[10px] font-bold text-primary">Início</span>
+</a>
+<!-- Inactive Items -->
+<a class="flex flex-col items-center gap-1 min-w-[64px] text-slate-400 hover:text-primary transition-colors group" href="#">
+<div class="p-1.5 rounded-full group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-[24px]">library_books</span>
+</div>
+<span class="text-[10px] font-medium">Módulos</span>
+</a>
+<a class="flex flex-col items-center gap-1 min-w-[64px] text-slate-400 hover:text-primary transition-colors group" href="#">
+<div class="p-1.5 rounded-full group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-[24px]">stethoscope</span>
+</div>
+<span class="text-[10px] font-medium">Simulações</span>
+</a>
+<a class="flex flex-col items-center gap-1 min-w-[64px] text-slate-400 hover:text-primary transition-colors group" href="#">
+<div class="p-1.5 rounded-full group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-[24px]">account_circle</span>
+</div>
+<span class="text-[10px] font-medium">Perfil</span>
+</a>
+</div>
+</nav>
+<style>
+        /* CSS to support safe area on iOS */
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 20px);
+        }
+        
+        /* Custom scrollbar hiding for clean UI */
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+</body></html>
